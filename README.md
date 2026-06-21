@@ -1,24 +1,146 @@
-## 💫 DANIEL JAEGER:
----<br><br># ¡Hola a todos! 👋<br><br>¡Bienvenidos a mi rincón en GitHub! Soy Daniel Jaeger, un apasionado programador autodidacta de 33 años con sede en Vitoria. 🌟 Es un placer tenerlos por aquí.<br><br>## Sobre mí 💼<br><br>- 🔬 Especializado en Python y Machine Learning.<br>- 🔒 También incursiono en Pentesting y estoy aprendiendo sobre ciberseguridad.<br>- 📚 Estudiante en la Fundación Telefónica en 42 Urduliz, ¡aprendiendo y creciendo cada día! 🚀<br>- 🎉 Amante de resolver retos de programación y escribir código como hobby.<br>- 🔗 Puedes ver mis títulos y experiencia en [LinkedIn](https://www.linkedin.com/in/daniel-iturralde-benito/).<br><br>## Mis Proyectos 🛠️<br><br>Aquí encontrarás una colección de mis proyectos personales, desde pequeñas herramientas útiles hasta proyectos más ambiciosos de Machine Learning. ¡Espero que encuentres algo interesante!<br><br>## Cómo Contactarme 📫<br><br>- 🐦 ¡Sígueme en [Instagram](https://www.instagram.com/danieljaeger90/) para estar al tanto de mis últimas aventuras en el mundo del código!<br>- 💬 No dudes en abrir un issue en cualquiera de mis repositorios si tienes alguna pregunta o sugerencia.<br><br>## Agradecimientos 💖<br><br>¡Gracias por visitar mi perfil! Vuestras visitas y contribuciones significan mucho para mí. ¡Espero que disfrutes explorando mis proyectos tanto como yo disfruto creándolos!<br><br>¡Diviértete explorando! 🚀<br><br>---
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=220&section=header&text=Daniel%20Jaeger&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Python%20%7C%20Machine%20Learning%20%7C%20Cybersecurity&descAlignY=55&descSize=20" width="100%"/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/daniel.iturralde.71/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/danieljaeger90/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-iturralde-benito/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/channel/UCMGYL5C5QMvAiLYUQCRuGIw) 
+<a href="https://www.linkedin.com/in/daniel-iturralde-benito/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=%C2%A1Hola+a+todos%21+%F0%9F%91%8B;Programador+autodidacta+%7C+33+a%C3%B1os+%7C+Vitoria;Especializado+en+Python+%26+Machine+Learning;Incursionando+en+Pentesting+%26+Ciberseguridad;Estudiante+en+42+Urduliz+(Fundaci%C3%B3n+Telef%C3%B3nica)" alt="Typing SVG" />
+</a>
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Zig](https://img.shields.io/badge/Zig-%23F7A41D.svg?style=for-the-badge&logo=zig&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vultr](https://img.shields.io/badge/Vultr-007BFC.svg?style=for-the-badge&logo=vultr) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=danieljaeger90&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=danieljaeger90&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=danieljaeger90&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
+<br>
+
+<table align="center" border="0">
+<tr>
+<td valign="top" width="50%">
+
+### 👨‍💻 Sobre mí
+
+```yaml
+nombre:      Daniel Iturralde (Daniel Jaeger)
+edad:        35
+ubicacion:   Vitoria-Gasteiz, País Vasco 🇪🇸
+ocupacion:   Programador autodidacta
+enfoque:     Python · Machine Learning
+explorando:  Pentesting · Ciberseguridad
+formacion:   42 Urduliz (Fundación Telefónica)
+hobby:       Resolver retos de programación
+```
+
+</td>
+<td valign="top" width="50%">
+
+### 🚀 Actualmente
+
+- 🔬 Aplicando **Machine Learning** a problemas reales con Python
+- 🔒 Aprendiendo **Pentesting** y fundamentos de ciberseguridad
+- 📚 Formándome en **42 Urduliz**, aprendiendo y creciendo cada día
+- 🎯 Resolviendo retos de programación por puro disfrute
+- 💼 Mi trayectoria y formación, en [LinkedIn »](https://www.linkedin.com/in/daniel-iturralde-benito/)
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+## 🌐 Conecta conmigo
+
+<a href="https://www.linkedin.com/in/daniel-iturralde-benito/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/danieljaeger90/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://github.com/DanielJaeger90" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+## 🛠️ Tech Stack
+
+### Lenguajes & Machine Learning
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+### Ciberseguridad & Pentesting
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white"/>
+
+### Herramientas
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</div>
+
+<br>
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DanielJaeger90&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bf91f3&text_color=c3ccdf&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielJaeger90&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c3ccdf&langs_count=8" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DanielJaeger90&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bf91f3&currStreakLabel=7aa2f7" />
+</div>
+
+<br>
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=danieljaeger90&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=DanielJaeger90&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=danieljaeger90&icon=0&color=0)](https://visitcount.itsvg.in)
+<br>
 
+## 📌 Proyectos Destacados
+
+> Aquí encontrarás una colección de mis proyectos personales, desde pequeñas herramientas útiles hasta proyectos más ambiciosos de Machine Learning. ¡Espero que encuentres algo interesante! Échales un vistazo en mis repositorios fijados 👆
+
+<br>
+
+## ✍️ Frase random del día
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</div>
+
+<br>
+
+## 💬 ¿Hablamos?
+
+No dudes en abrir un **issue** en cualquiera de mis repositorios si tienes una pregunta, una sugerencia o simplemente quieres charlar sobre código, ML o ciberseguridad.
+
+<div align="center">
+
+### 💖 ¡Gracias por pasarte por aquí!
+
+Vuestras visitas y contribuciones significan mucho para mí.
+Espero que disfrutéis explorando mis proyectos tanto como yo disfruto creándolos.
+
+**¡Diviértete explorando! 🚀**
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=DanielJaeger90&color=7aa2f7&style=for-the-badge&label=PERFIL+VISITADO)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%"/>
+
+</div>
